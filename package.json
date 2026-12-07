@@ -73,7 +73,7 @@
     "test:browser": "node scripts/test-env.mjs LATCH_OPEN_TAB=1 LATCH_ACTION_FAILURES=1 LATCH_POPUP_WORKFLOW=1 LATCH_POPUP_UI=1 LATCH_NATIVE_WORKFLOW=1 LATCH_IDENTITY=1 LATCH_EXPLORATION=1 -- --test --test-concurrency=1 test/open-tab-browser.test.mjs test/action-failures-browser.test.mjs test/popup-workflow.test.mjs test/popup-ui.test.mjs test/native-workflow-browser.test.mjs test/identity-browser.test.mjs test/exploration-browser.test.mjs"
   },
   "dependencies": {
-    "playwright-core": "1.65.1",
-    "ws": "8.22.0"
+    "playwright-core": "1.65.2",
+    "ws": "8.23.1"
   }
 }
